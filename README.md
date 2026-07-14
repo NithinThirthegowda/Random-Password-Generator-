@@ -1,101 +1,143 @@
-# Random-Password-Generator-
-A Password Generator is a tool that automatically creates strong, random, and secure passwords based on user-defined criteria such as length and character types. It helps users protect their accounts from unauthorized access by generating difficult-to-guess passwords.Edited task.md
-Edited package.json
-Edited package.json
-Edited tsconfig.json
-Edited .env
-Edited package.json
-Edited vite.config.ts
-Edited tsconfig.json
-Edited index.html
-Edited db.ts
-Edited security.ts
-Edited index.ts
-Edited task.md
-Edited types.ts
-Edited api.ts
-Edited index.css
-Edited Sidebar.tsx
-Edited Toast.tsx
-Edited Dashboard.tsx
-Edited Settings.tsx
-Edited About.tsx
-Edited Help.tsx
-Edited App.tsx
-Edited main.tsx
-Viewed task.md:1-22
-Edited task.md
-Edited README.md
-Edited walkthrough.md
-Ran command: `npm run install:all`
+# SecurePass AI – Advanced Password Generator & Cyber Dashboard
 
-I have initiated the installation of dependencies across the root, frontend, and backend packages in the background. 
+SecurePass AI is an advanced, production-ready full-stack cybersecurity application designed to generate cryptographically secure passwords, perform information-theoretic complexity analysis, estimate multi-tier brute-force decryption windows, and manage secure session histories. 
 
-Once the installation completes, I will verify the build of the TypeScript code for both the frontend and backend to ensure complete type safety and correctness.
-
-Ran command: `npm run build`
-Viewed Dashboard.tsx:1-800
-Edited Dashboard.tsx
-Viewed Help.tsx:1-120
-Edited Help.tsx
-Viewed Settings.tsx:1-210
-Edited Settings.tsx
-Ran command: `npm run build`
-Edited test-security.ts
-Ran command: `npx tsx test-security.ts`
-Viewed task.md:15-22
-Edited task.md
-
-I have successfully built and verified the **SecurePass AI** full-stack cybersecurity application.
-
-Here is a summary of the work completed:
-
-### 📂 Root Project Manager
-*   [package.json](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/package.json): Configures concurrent execution scripts.
-*   [README.md](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/README.md): Detailed installation guides, REST endpoint schemas, and console shortcuts.
-*   [test-security.ts](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/test-security.ts): Automated cryptographic validation checking length, sets matching, visual-similar exclusion, and brute-force time logic.
-
-### 🛡️ Backend APIs & Engine
-*   [db.ts](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts): SQLite wrapper using a 5-table relational schema ([PasswordHistory](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts), [PasswordLength](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts), [Strength](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts), [Entropy](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts), [GeneratedDate](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/db.ts)) with automatic 20-row limit rotation and base64 obfuscation.
-*   [security.ts](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/utils/security.ts): Secure password generator algorithm (Fisher-Yates CSPRNG), Shannon entropy summation ($H = -\sum p(x) \log_2 p(x)$), pool entropy calculations ($L \log_2 R$), sequence filters, and offline GPU crack-time estimates.
-*   [index.ts](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/backend/src/index.ts): Express server implementing Helmet, CORS headers, API Rate Limiting, input sanitation, and history logs database queries.
-
-### 💻 Frontend Client
-*   [Dashboard.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/pages/Dashboard.tsx): Modern terminal controller with range sliders, auto-generation toggles, real-time strength bar gauges, Recharts analytic trends (entropy mapping & categorization counts), and TXT/CSV/PDF document exporters.
-*   [Settings.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/pages/Settings.tsx): Preset configuration loader (Basic, Strong, Enterprise presets) and light/dark theme toggle.
-*   [About.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/pages/About.tsx): Math equation breakdowns of Shannon Entropy and search spaces.
-*   [Help.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/pages/Help.tsx): FAQ guidelines, system hotkey maps, and cybersecurity disclaimers.
-*   [Sidebar.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/components/Sidebar.tsx) & [Toast.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/components/Toast.tsx): Drawer panels and context notification overlays.
-*   [App.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/App.tsx) & [main.tsx](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/main.tsx): SPA state manager and React DOM mount anchor.
-*   [index.css](file:///c:/Users/Nithin%20J%20T/Downloads/New%20folder/frontend/src/index.css): Imports Tailwind CSS v4, styling glassmorphic containers and animated grid scanline overlays.
+This project demonstrates robust secure coding practices (OWASP compliance) and acts as an excellent portfolio item or final-year B.E./B.Tech Cyber Security project.
 
 ---
 
-### 🔍 Verification Report
-I ran the automated security test script:
-```bash
-npx tsx test-security.ts
-```
-**Results:**
-*   `Test Case 1 (16 chars, all sets)`: ✅ **PASS**
-*   `Test Case 2 (Exclude visual similar chars)`: ✅ **PASS**
-*   `Test Case 3 (Exclude ambiguous symbols)`: ✅ **PASS**
-*   `Test Case 4 (Intelligent Shield Analyzer)`: ✅ **PASS** 
-    *   *Evaluated "password" as Weak (17/100 score)*
-    *   *Evaluated secure string "Kj9#fG2&mP5$qR8!" as Very Strong (100/100 score, 104.87 bits pool entropy, GPU attack estimate: Trillions of Centuries)*
+## 🚀 Key Features
 
-Additionally, compilation checks on both TypeScript workspaces compiled successfully:
-```bash
-npm run build
-```
-The client compiled into optimized chunks and the backend built clean `.js` entry points under `dist`.
+*   **Cryptographically Secure Generator**: Utilizes Node's CSPRNG (`crypto.randomBytes`) combined with a secure Fisher-Yates shuffle to generate cryptographically random keys.
+*   **Intelligent Shield Analyzer**:
+    *   **Shannon Entropy**: Calculates real-time information density in bits using $H = -\sum p(x) \log_2 p(x)$.
+    *   **Search Space Pool Entropy**: Calculates bits of theoretical entropy $E = L \log_2(R)$.
+    *   **Pattern & Dictionary Scanning**: Evaluates sequential letters (`abc`), keyboard sweeps (`qwerty`), numeric rows (`123`), repeating keys (`aaa`), and dictionary matches.
+*   **Relational SQLite DB History**: Stores the last 20 generated ciphers using a highly normalized, 5-table schema design. Passwords are base64-encrypted prior to database entry.
+*   **Security Dashboard Analytics**: Visualizes historical entropy logs and password strength distributions using interactive line/pie charts (Recharts).
+*   **Multi-Format Exporters**: One-click client-side report generator for **TXT**, **CSV**, and formatted **PDF Reports**.
+*   **System Presets**: Preconfigured security policies (Basic, Strong, Enterprise) compliant with NIST recommendations.
+*   **Premium Cybersecurity Theme**: High-fidelity dark glassmorphic design featuring neon green/blue animations, responsive sidebars, keyboard hotkeys, and dynamic toasts.
 
 ---
 
-### 🚀 Running the Project
-To run the full stack web application concurrently:
-1.  **Install dependencies**: `npm run install:all`
-2.  **Start development server**: `npm run dev`
-3.  **View UI**: Open [http://localhost:5173](http://localhost:5173) in your browser.
+## 📂 Project Structure
 
-You can inspect the [Walkthrough](file:///C:/Users/Nithin%20J%20T/.gemini/antigravity/brain/a425485e-d867-4412-88b0-b16e78d9df03/walkthrough.md) and [Task List](file:///C:/Users/Nithin%20J%20T/.gemini/antigravity/brain/a425485e-d867-4412-88b0-b16e78d9df03/task.md) artifacts for detailed code audits. Enjoy using SecurePass AI!
+```text
+SecurePass AI/
+├── backend/
+│   ├── src/
+│   │   ├── db.ts               # SQLite tables & query handlers
+│   │   ├── index.ts            # REST API endpoints & Express setup
+│   │   └── utils/
+│   │       └── security.ts     # Generation, entropy, & crack time math
+│   ├── tsconfig.json           # Backend compiler options
+│   ├── package.json            # Express, Helmet, Rate Limit dependencies
+│   └── .env                    # PORT & database path variables
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Sidebar.tsx     # Drawer menu & system health
+│   │   │   └── Toast.tsx       # Alert portal context & hooks
+│   │   ├── pages/
+│   │   │   ├── Dashboard.tsx   # Sliders, metrics, graphs, history table
+│   │   │   ├── Settings.tsx    # Preset policy buttons & themes
+│   │   │   ├── About.tsx       # Shannon entropy & cracking mathematical proof
+│   │   │   └── Help.tsx        # FAQ, command reference, & support
+│   │   ├── services/
+│   │   │   └── api.ts          # Native fetch client for endpoints
+│   │   ├── types.ts            # Type structures
+│   │   ├── App.tsx             # Coordinator & routing logic
+│   │   ├── main.tsx            # React DOM mounting
+│   │   └── index.css           # Tailwind v4 directives & glass effects
+│   ├── package.json            # Recharts, Lucide, Tailwind v4
+│   ├── index.html              # Core HTML structure & Google Fonts
+│   └── vite.config.ts          # Vite configuration
+├── package.json                # Root coordinator (concurrently)
+└── README.md                   # Installation & usage documentation
+```
+
+---
+
+## 🛠️ Installation & Setup
+
+Ensure you have **Node.js (v18+)** installed.
+
+### 1. Clone & Install Dependencies
+Run the installation command from the **root** folder. This helper script installs the required dependencies for both the frontend and backend in one run:
+
+```bash
+npm run install:all
+```
+
+Alternatively, you can install them manually inside their folders:
+```bash
+# Backend setup
+cd backend && npm install
+
+# Frontend setup
+cd ../frontend && npm install
+```
+
+### 2. Start Development Environment
+Run the dev script from the **root** folder. This starts both the backend API and frontend Vite server concurrently:
+
+```bash
+npm run dev
+```
+
+*   **Frontend Client**: [http://localhost:5173](http://localhost:5173)
+*   **Backend REST API**: [http://localhost:5000/api](http://localhost:5000/api)
+
+---
+
+## 🔒 Security Architectures (OWASP Compliance)
+
+1.  **Strict Input Validation**: Endpoint parameters (`length`, options) are sanitized and validated. Out-of-bounds configurations (lengths outside 4–128) are blocked.
+2.  **Helmet Protection**: Integrates Helmet middleware to secure HTTP headers, block clickjacking, disable MIME sniffing, and enforce Content Security Policies.
+3.  **CORS Filters**: Configured to restrict REST API access exclusively to the verified local frontend origin (`http://localhost:5173`).
+4.  **API Rate Limiting**: Standard API window limits (150 requests / 15 mins) protect endpoints against brute force attempts and DDoS traffic.
+5.  **CSPRNG Obscurity**: Uses a secure hardware-source random generator. In-memory values are base64 obfuscated when written into SQLite files.
+
+---
+
+## 📊 REST API Endpoints
+
+### 1. Generate Secure Password
+*   **Route**: `POST /api/generate`
+*   **Headers**: `Content-Type: application/json`
+*   **Request Body**:
+    ```json
+    {
+      "length": 16,
+      "includeUppercase": true,
+      "includeLowercase": true,
+      "includeNumbers": true,
+      "includeSpecial": true,
+      "excludeSimilar": false,
+      "excludeAmbiguous": false
+    }
+    ```
+*   **Response**: Returns the generated password string and full strength analysis payload (entropy, metrics, crack times, recommendations).
+
+### 2. Analyze Custom Password
+*   **Route**: `POST /api/analyze`
+*   **Request Body**:
+    ```json
+    {
+      "password": "UserCustomPassword123!"
+    }
+    ```
+*   **Response**: Analysis payload.
+
+### 3. Database History Log Enquiries
+*   `GET /api/history` - Returns the last 20 log records from the database.
+*   `POST /api/history` - Adds a password record to the history database.
+*   `DELETE /api/history/:id` - Deletes a specific history record.
+*   `DELETE /api/history` - Truncates the history logs.
+
+---
+
+## ⌨️ Console Shortcuts
+*   `Alt + G`: Auto-generate new password in the output terminal.
+*   `Alt + C`: Copy the active generated password to clipboard.
